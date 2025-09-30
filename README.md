@@ -1,1 +1,3 @@
-# LSG-0612-PR-MidTerm_init
+# DAW-0612-PR-MidTerm
+
+Recuerda añadir el enlace al vídeo de demo en el README (obligatorio).
